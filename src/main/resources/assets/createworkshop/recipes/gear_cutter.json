@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " M ",
+  "SCS",
+  " X "
+ ],
+ "key": {
+  "M": {
+   "item": "create:ingredient",
+   "data": 14
+  },
+  "S": {
+   "item": "create:ingredient",
+   "data": 24
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:gear_cutter",
+  "count": 1
+ }
+}

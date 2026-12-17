@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "part=0": {
+   "model": "createworkshop:vsg_gears"
+  },
+  "part=1": {
+   "model": "createworkshop:fly_wheel"
+  },
+  "part=2": {
+   "model": "createworkshop:clutch_shoes"
+  },
+  "part=3": {
+   "model": "createworkshop:ratchet"
+  },
+  "part=4": {
+   "model": "createworkshop:brake_disc"
+  },
+  "part=5": {
+   "model": "createworkshop:vsg_gears"
+  },
+  "part=6": {
+   "model": "createworkshop:tension_sprocket"
+  },
+  "part=7": {
+   "model": "createworkshop:vsg_gears"
+  },
+  "part=8": {
+   "model": "createworkshop:osc_crank"
+  },
+  "part=9": {
+   "model": "createworkshop:osc_rocker"
+  },
+  "part=10": {
+   "model": "createworkshop:cam_lobe"
+  },
+  "part=11": {
+   "model": "createworkshop:cam_follower"
+  },
+  "part=12": {
+   "model": "createworkshop:spring_coil"
+  },
+  "part=13": {
+   "model": "createworkshop:limiter_plates"
+  },
+  "part=14": {
+   "model": "createworkshop:vsg_gears"
+  },
+  "part=15": {
+   "model": "createworkshop:vsg_gears"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " E ",
+  "XCX",
+  " S "
+ ],
+ "key": {
+  "E": {
+   "item": "create:ingredient",
+   "data": 10
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "S": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:dynamometer",
+  "count": 1
+ }
+}

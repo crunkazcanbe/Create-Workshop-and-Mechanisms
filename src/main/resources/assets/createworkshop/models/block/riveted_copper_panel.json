@@ -1,0 +1,6 @@
+{
+ "parent": "block/cube_all",
+ "textures": {
+  "all": "createworkshop:block/riveted_copper_panel"
+ }
+}

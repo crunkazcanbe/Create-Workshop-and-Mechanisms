@@ -1,0 +1,42 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/load_plate",
+  "t": "createworkshop:block/load_plate",
+  "i": "create:block/industrial_iron"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    15,
+    4,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#i"
+    },
+    "south": {
+     "texture": "#i"
+    },
+    "east": {
+     "texture": "#i"
+    },
+    "west": {
+     "texture": "#i"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#i"
+    }
+   }
+  }
+ ]
+}

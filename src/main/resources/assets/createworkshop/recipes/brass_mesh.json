@@ -1,0 +1,21 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "B B",
+  " S ",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  },
+  "S": {
+   "item": "createworkshop:andesite_mesh"
+  }
+ },
+ "result": {
+  "item": "createworkshop:brass_mesh",
+  "count": 1
+ }
+}

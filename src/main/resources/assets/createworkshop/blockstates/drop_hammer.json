@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:drop_hammer"
+  },
+  "facing=east": {
+   "model": "createworkshop:drop_hammer",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:drop_hammer",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:drop_hammer",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " P ",
+  "RCR",
+  " X "
+ ],
+ "key": {
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:programmable_sequencer",
+  "count": 1
+ }
+}

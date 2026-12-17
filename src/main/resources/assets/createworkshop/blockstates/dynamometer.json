@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:dynamometer",
+   "uvlock": true,
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:dynamometer",
+   "uvlock": true
+  },
+  "axis=z": {
+   "model": "createworkshop:dynamometer",
+   "uvlock": true,
+   "x": 90
+  }
+ }
+}

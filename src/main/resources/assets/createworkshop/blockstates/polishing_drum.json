@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:polishing_drum"
+  },
+  "facing=east": {
+   "model": "createworkshop:polishing_drum",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:polishing_drum",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:polishing_drum",
+   "y": 270
+  }
+ }
+}

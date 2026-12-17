@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:sorting_carousel"
+  },
+  "facing=east": {
+   "model": "createworkshop:sorting_carousel"
+  },
+  "facing=south": {
+   "model": "createworkshop:sorting_carousel"
+  },
+  "facing=west": {
+   "model": "createworkshop:sorting_carousel"
+  }
+ }
+}

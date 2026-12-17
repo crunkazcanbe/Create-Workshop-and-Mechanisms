@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:riveting_machine"
+  },
+  "facing=east": {
+   "model": "createworkshop:riveting_machine",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:riveting_machine",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:riveting_machine",
+   "y": 270
+  }
+ }
+}

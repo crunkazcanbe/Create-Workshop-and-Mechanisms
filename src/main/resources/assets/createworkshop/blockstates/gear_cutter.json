@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:gear_cutter"
+  },
+  "facing=east": {
+   "model": "createworkshop:gear_cutter",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:gear_cutter",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:gear_cutter",
+   "y": 270
+  }
+ }
+}

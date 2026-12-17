@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " S ",
+  "XCX",
+  " S "
+ ],
+ "key": {
+  "S": {
+   "item": "create:cogwheel_small"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:planetary_gearset",
+  "count": 1
+ }
+}

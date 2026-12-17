@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " S ",
+  "PBP"
+ ],
+ "key": {
+  "S": {
+   "item": "create:ingredient",
+   "data": 22
+  },
+  "P": {
+   "item": "create:fluid_pipe"
+  },
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:pressure_gauge",
+  "count": 1
+ }
+}

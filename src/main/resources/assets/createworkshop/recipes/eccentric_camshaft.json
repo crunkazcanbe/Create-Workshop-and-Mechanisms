@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " T ",
+  "XCX",
+  " R "
+ ],
+ "key": {
+  "T": {
+   "item": "minecraft:redstone_torch"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  },
+  "R": {
+   "item": "createworkshop:iron_rod"
+  }
+ },
+ "result": {
+  "item": "createworkshop:eccentric_camshaft",
+  "count": 1
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "create:block/industrial_iron",
+  "i": "create:block/industrial_iron",
+  "b": "create:block/brass_block"
+ },
+ "elements": [
+  {
+   "from": [
+    12.5,
+    3,
+    6
+   ],
+   "to": [
+    14.5,
+    5,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#i"
+    },
+    "south": {
+     "texture": "#i"
+    },
+    "east": {
+     "texture": "#i"
+    },
+    "west": {
+     "texture": "#i"
+    },
+    "up": {
+     "texture": "#i"
+    },
+    "down": {
+     "texture": "#i"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    2.5,
+    5
+   ],
+   "to": [
+    15,
+    5.5,
+    6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#b"
+    },
+    "south": {
+     "texture": "#b"
+    },
+    "east": {
+     "texture": "#b"
+    },
+    "west": {
+     "texture": "#b"
+    },
+    "up": {
+     "texture": "#b"
+    },
+    "down": {
+     "texture": "#b"
+    }
+   }
+  }
+ ]
+}

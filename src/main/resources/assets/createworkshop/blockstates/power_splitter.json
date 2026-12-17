@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:power_splitter",
+   "uvlock": true,
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:power_splitter",
+   "uvlock": true
+  },
+  "axis=z": {
+   "model": "createworkshop:power_splitter",
+   "uvlock": true,
+   "x": 90
+  }
+ }
+}

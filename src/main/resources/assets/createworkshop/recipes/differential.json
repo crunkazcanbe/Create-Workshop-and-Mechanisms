@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " X ",
+  "XCX",
+  " P "
+ ],
+ "key": {
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  }
+ },
+ "result": {
+  "item": "createworkshop:differential",
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " E ",
+  "XCX",
+  " R "
+ ],
+ "key": {
+  "E": {
+   "item": "create:ingredient",
+   "data": 10
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "createworkshop:tachometer",
+  "count": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "P",
+  "C",
+  "X"
+ ],
+ "key": {
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:clock_movement",
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " G ",
+  "CKC",
+  " X "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "C": {
+   "item": "create:ingredient",
+   "data": 22
+  },
+  "K": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:auto_lubricator",
+  "count": 1
+ }
+}

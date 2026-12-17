@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " E ",
+  "GCG",
+  " R "
+ ],
+ "key": {
+  "E": {
+   "item": "create:ingredient",
+   "data": 10
+  },
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "createworkshop:position_sensor",
+  "count": 1
+ }
+}

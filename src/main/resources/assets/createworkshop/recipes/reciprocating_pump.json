@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "SPS",
+  "XCX",
+  " R "
+ ],
+ "key": {
+  "S": {
+   "item": "create:ingredient",
+   "data": 22
+  },
+  "P": {
+   "item": "minecraft:piston"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "R": {
+   "item": "createworkshop:iron_rod"
+  }
+ },
+ "result": {
+  "item": "createworkshop:reciprocating_pump",
+  "count": 1
+ }
+}

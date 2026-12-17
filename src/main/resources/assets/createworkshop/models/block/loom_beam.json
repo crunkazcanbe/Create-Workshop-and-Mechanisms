@@ -1,0 +1,41 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "minecraft:blocks/log_spruce",
+  "l": "minecraft:blocks/log_spruce"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    8,
+    1
+   ],
+   "to": [
+    14,
+    10,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#l"
+    },
+    "south": {
+     "texture": "#l"
+    },
+    "east": {
+     "texture": "#l"
+    },
+    "west": {
+     "texture": "#l"
+    },
+    "up": {
+     "texture": "#l"
+    },
+    "down": {
+     "texture": "#l"
+    }
+   }
+  }
+ ]
+}

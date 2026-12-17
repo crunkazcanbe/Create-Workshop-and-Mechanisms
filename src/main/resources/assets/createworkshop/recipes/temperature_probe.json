@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "G",
+  "C",
+  "B"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass_pane"
+  },
+  "C": {
+   "item": "create:ingredient",
+   "data": 16
+  },
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:temperature_probe",
+  "count": 1
+ }
+}

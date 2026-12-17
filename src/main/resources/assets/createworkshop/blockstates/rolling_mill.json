@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:rolling_mill"
+  },
+  "facing=east": {
+   "model": "createworkshop:rolling_mill",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:rolling_mill",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:rolling_mill",
+   "y": 270
+  }
+ }
+}

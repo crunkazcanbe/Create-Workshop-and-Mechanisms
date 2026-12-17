@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:wire_drawing_machine"
+  },
+  "facing=east": {
+   "model": "createworkshop:wire_drawing_machine",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:wire_drawing_machine",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:wire_drawing_machine",
+   "y": 270
+  }
+ }
+}

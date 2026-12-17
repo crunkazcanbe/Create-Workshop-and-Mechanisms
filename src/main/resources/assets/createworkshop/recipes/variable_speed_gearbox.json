@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " P ",
+  "XCX",
+  " G "
+ ],
+ "key": {
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "G": {
+   "item": "createworkshop:machined_gear"
+  }
+ },
+ "result": {
+  "item": "createworkshop:variable_speed_gearbox",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:programmable_sequencer"
+  },
+  "facing=east": {
+   "model": "createworkshop:programmable_sequencer",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:programmable_sequencer",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:programmable_sequencer",
+   "y": 270
+  }
+ }
+}

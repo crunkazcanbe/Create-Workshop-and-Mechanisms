@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " S ",
+  "XCX",
+  " B "
+ ],
+ "key": {
+  "S": {
+   "item": "create:ingredient",
+   "data": 23
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "B": {
+   "item": "createworkshop:bolts"
+  }
+ },
+ "result": {
+  "item": "createworkshop:torque_limiter",
+  "count": 1
+ }
+}

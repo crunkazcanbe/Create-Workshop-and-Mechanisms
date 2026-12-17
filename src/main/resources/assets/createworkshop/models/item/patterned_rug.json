@@ -1,0 +1,7 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "createworkshop:item/rug_base",
+  "layer1": "createworkshop:item/rug_pattern"
+ }
+}

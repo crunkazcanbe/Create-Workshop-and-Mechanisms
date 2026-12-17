@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:torque_limiter",
+   "uvlock": true,
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:torque_limiter",
+   "uvlock": true
+  },
+  "axis=z": {
+   "model": "createworkshop:torque_limiter",
+   "uvlock": true,
+   "x": 90
+  }
+ }
+}

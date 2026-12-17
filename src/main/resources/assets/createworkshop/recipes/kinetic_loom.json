@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "RSR",
+  "PAP",
+  "PXP"
+ ],
+ "key": {
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "P": {
+   "type": "forge:ore_dict",
+   "ore": "plankWood"
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:kinetic_loom",
+  "count": 1
+ }
+}

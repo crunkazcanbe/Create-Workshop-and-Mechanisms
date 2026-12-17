@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:flow_meter",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:flow_meter"
+  },
+  "axis=z": {
+   "model": "createworkshop:flow_meter",
+   "x": 90
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "SIS",
+  "XAX",
+  "SIS"
+ ],
+ "key": {
+  "S": {
+   "item": "create:ingredient",
+   "data": 24
+  },
+  "I": {
+   "item": "minecraft:iron_block"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "A": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:rolling_mill",
+  "count": 1
+ }
+}

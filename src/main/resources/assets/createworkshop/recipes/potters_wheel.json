@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "SSS",
+  "ACA",
+  " X "
+ ],
+ "key": {
+  "S": {
+   "type": "forge:ore_dict",
+   "ore": "slabWood"
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:potters_wheel",
+  "count": 1
+ }
+}

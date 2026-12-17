@@ -1,0 +1,63 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/seq_drum",
+  "d": "createworkshop:block/seq_drum",
+  "b": "create:block/brass_block",
+  "a": "create:block/axis"
+ },
+ "elements": [
+  {
+   "from": [
+    3.5,
+    5,
+    4
+   ],
+   "to": [
+    12.5,
+    11,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#d"
+    },
+    "south": {
+     "texture": "#d"
+    },
+    "east": {
+     "texture": "#b"
+    },
+    "west": {
+     "texture": "#b"
+    },
+    "up": {
+     "texture": "#d"
+    },
+    "down": {
+     "texture": "#d"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    7,
+    6
+   ],
+   "to": [
+    13,
+    9,
+    8
+   ],
+   "faces": {
+    "east": {
+     "texture": "#a"
+    },
+    "west": {
+     "texture": "#a"
+    }
+   }
+  }
+ ]
+}

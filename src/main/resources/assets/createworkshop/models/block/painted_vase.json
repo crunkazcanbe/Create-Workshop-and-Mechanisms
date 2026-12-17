@@ -1,0 +1,179 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/vase_paint",
+  "v": "createworkshop:block/vase_paint",
+  "x": "minecraft:blocks/coal_block"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    5
+   ],
+   "to": [
+    11,
+    2,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "east": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "west": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#v",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    2,
+    3
+   ],
+   "to": [
+    13,
+    10,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "east": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "west": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#v",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    10,
+    5
+   ],
+   "to": [
+    11,
+    13,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "east": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "west": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#v",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    13,
+    4
+   ],
+   "to": [
+    12,
+    15,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "east": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "west": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#v",
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#v",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    14.9,
+    5
+   ],
+   "to": [
+    11,
+    14.9,
+    11
+   ],
+   "faces": {
+    "up": {
+     "texture": "#x"
+    }
+   }
+  }
+ ]
+}

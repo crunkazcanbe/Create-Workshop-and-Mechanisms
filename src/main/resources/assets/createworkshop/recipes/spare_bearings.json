@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:iron_nugget"
+  },
+  {
+   "item": "minecraft:iron_nugget"
+  },
+  {
+   "item": "minecraft:iron_nugget"
+  },
+  {
+   "item": "minecraft:iron_nugget"
+  },
+  {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  {
+   "item": "createworkshop:grease"
+  }
+ ],
+ "result": {
+  "item": "createworkshop:spare_bearings",
+  "count": 2
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:mechanical_sieve"
+  },
+  "facing=east": {
+   "model": "createworkshop:mechanical_sieve",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:mechanical_sieve",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:mechanical_sieve",
+   "y": 270
+  }
+ }
+}

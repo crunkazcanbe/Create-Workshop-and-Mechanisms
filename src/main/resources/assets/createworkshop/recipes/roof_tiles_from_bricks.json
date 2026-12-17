@@ -1,0 +1,16 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "BB",
+  "BB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:brick"
+  }
+ },
+ "result": {
+  "item": "createworkshop:roof_tiles",
+  "count": 2
+ }
+}

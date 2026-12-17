@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:position_sensor"
+  },
+  "facing=east": {
+   "model": "createworkshop:position_sensor",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:position_sensor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:position_sensor",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "createworkshop:position_sensor",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "createworkshop:position_sensor",
+   "x": 90
+  }
+ }
+}

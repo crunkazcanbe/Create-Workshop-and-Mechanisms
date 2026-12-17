@@ -1,0 +1,16 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  }
+ },
+ "result": {
+  "item": "createworkshop:punch_card",
+  "count": 2
+ }
+}

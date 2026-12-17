@@ -1,0 +1,74 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/shop_hob",
+  "h": "createworkshop:block/shop_hob",
+  "a": "create:block/axis"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    6,
+    6
+   ],
+   "to": [
+    13,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#h"
+    },
+    "south": {
+     "texture": "#h"
+    },
+    "east": {
+     "texture": "#h"
+    },
+    "west": {
+     "texture": "#h"
+    },
+    "up": {
+     "texture": "#h"
+    },
+    "down": {
+     "texture": "#h"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    7,
+    7
+   ],
+   "to": [
+    15,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#a"
+    },
+    "south": {
+     "texture": "#a"
+    },
+    "east": {
+     "texture": "#a"
+    },
+    "west": {
+     "texture": "#a"
+    },
+    "up": {
+     "texture": "#a"
+    },
+    "down": {
+     "texture": "#a"
+    }
+   }
+  }
+ ]
+}

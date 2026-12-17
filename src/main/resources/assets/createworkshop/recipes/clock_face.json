@@ -1,0 +1,21 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "QQQ",
+  "QBQ",
+  "QQQ"
+ ],
+ "key": {
+  "Q": {
+   "item": "minecraft:quartz"
+  },
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:clock_face",
+  "count": 8
+ }
+}

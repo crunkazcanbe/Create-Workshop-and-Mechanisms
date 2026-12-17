@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/encased_shaft/block_brass",
+ "textures": {
+  "casing": "createworkshop:block/tachometer_dial",
+  "particle": "create:block/brass_casing"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "  B",
+  "ICI",
+  "I  "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:bucket"
+  },
+  "C": {
+   "item": "create:ingredient",
+   "data": 22
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "item": "createworkshop:grease_gun",
+  "count": 1
+ }
+}

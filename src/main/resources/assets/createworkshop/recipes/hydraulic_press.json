@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "RPR",
+  "RCR",
+  " X "
+ ],
+ "key": {
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "P": {
+   "item": "create:press"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:hydraulic_press",
+  "count": 1
+ }
+}

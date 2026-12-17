@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:eccentric_camshaft",
+   "uvlock": true,
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:eccentric_camshaft",
+   "uvlock": true
+  },
+  "axis=z": {
+   "model": "createworkshop:eccentric_camshaft",
+   "uvlock": true,
+   "x": 90
+  }
+ }
+}

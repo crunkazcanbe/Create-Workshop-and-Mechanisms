@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "III",
+  " i ",
+  "AAA"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_block"
+  },
+  "i": {
+   "item": "minecraft:iron_ingot"
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  }
+ },
+ "result": {
+  "item": "createworkshop:forging_anvil",
+  "count": 1
+ }
+}

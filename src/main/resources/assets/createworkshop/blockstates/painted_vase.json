@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "color=white": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=orange": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=magenta": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=light_blue": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=yellow": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=lime": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=pink": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=gray": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=silver": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=cyan": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=purple": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=blue": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=brown": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=green": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=red": {
+   "model": "createworkshop:painted_vase"
+  },
+  "color=black": {
+   "model": "createworkshop:painted_vase"
+  }
+ }
+}

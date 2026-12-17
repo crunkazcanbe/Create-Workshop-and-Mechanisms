@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " I ",
+  "XCX",
+  " R "
+ ],
+ "key": {
+  "I": {
+   "item": "create:ingredient",
+   "data": 24
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "createworkshop:brake_assembly",
+  "count": 1
+ }
+}

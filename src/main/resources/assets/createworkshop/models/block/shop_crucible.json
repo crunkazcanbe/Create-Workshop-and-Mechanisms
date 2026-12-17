@@ -1,0 +1,157 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/shop_crucible",
+  "k": "createworkshop:block/shop_crucible",
+  "m": "createworkshop:block/shop_molten",
+  "i": "create:block/industrial_iron"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    9,
+    6
+   ],
+   "to": [
+    12,
+    15,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k"
+    },
+    "south": {
+     "texture": "#k"
+    },
+    "east": {
+     "texture": "#k"
+    },
+    "west": {
+     "texture": "#k"
+    },
+    "up": {
+     "texture": "#k"
+    },
+    "down": {
+     "texture": "#k"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    14.6,
+    7
+   ],
+   "to": [
+    11,
+    14.6,
+    12
+   ],
+   "faces": {
+    "up": {
+     "texture": "#m"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    13,
+    5
+   ],
+   "to": [
+    9,
+    14.5,
+    6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k"
+    },
+    "south": {
+     "texture": "#k"
+    },
+    "east": {
+     "texture": "#k"
+    },
+    "west": {
+     "texture": "#k"
+    },
+    "up": {
+     "texture": "#k"
+    },
+    "down": {
+     "texture": "#k"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    11,
+    8.5
+   ],
+   "to": [
+    4,
+    12,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#i"
+    },
+    "south": {
+     "texture": "#i"
+    },
+    "east": {
+     "texture": "#i"
+    },
+    "west": {
+     "texture": "#i"
+    },
+    "up": {
+     "texture": "#i"
+    },
+    "down": {
+     "texture": "#i"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    11,
+    8.5
+   ],
+   "to": [
+    13,
+    12,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#i"
+    },
+    "south": {
+     "texture": "#i"
+    },
+    "east": {
+     "texture": "#i"
+    },
+    "west": {
+     "texture": "#i"
+    },
+    "up": {
+     "texture": "#i"
+    },
+    "down": {
+     "texture": "#i"
+    }
+   }
+  }
+ ],
+ "ambientocclusion": false
+}

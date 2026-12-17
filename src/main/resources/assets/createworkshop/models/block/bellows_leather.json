@@ -1,0 +1,41 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "createworkshop:block/bellows_leather",
+  "l": "createworkshop:block/bellows_leather"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    4,
+    3
+   ],
+   "to": [
+    14,
+    10,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#l"
+    },
+    "south": {
+     "texture": "#l"
+    },
+    "east": {
+     "texture": "#l"
+    },
+    "west": {
+     "texture": "#l"
+    },
+    "up": {
+     "texture": "#l"
+    },
+    "down": {
+     "texture": "#l"
+    }
+   }
+  }
+ ]
+}

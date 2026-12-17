@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:clock_movement"
+  },
+  "facing=east": {
+   "model": "createworkshop:clock_movement",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:clock_movement",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:clock_movement",
+   "y": 270
+  }
+ }
+}

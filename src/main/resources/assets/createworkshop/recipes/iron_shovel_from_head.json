@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "createworkshop:iron_shovel_head"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  }
+ ],
+ "result": {
+  "item": "minecraft:iron_shovel",
+  "nbt": {
+   "ench": [
+    {
+     "id": 34,
+     "lvl": 1
+    }
+   ]
+  }
+ }
+}

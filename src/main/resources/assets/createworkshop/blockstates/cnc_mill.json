@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:cnc_mill"
+  },
+  "facing=east": {
+   "model": "createworkshop:cnc_mill",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:cnc_mill",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:cnc_mill",
+   "y": 270
+  }
+ }
+}

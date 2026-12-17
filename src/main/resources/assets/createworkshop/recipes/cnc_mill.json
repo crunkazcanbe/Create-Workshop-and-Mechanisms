@@ -1,0 +1,33 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " P ",
+  "BCB",
+  "AXA"
+ ],
+ "key": {
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  },
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:cnc_mill",
+  "count": 1
+ }
+}

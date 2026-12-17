@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "part=0": {
+   "model": "createworkshop:shop_ram"
+  },
+  "part=1": {
+   "model": "createworkshop:shop_roller"
+  },
+  "part=2": {
+   "model": "createworkshop:shop_spool"
+  },
+  "part=3": {
+   "model": "createworkshop:shop_hob"
+  },
+  "part=4": {
+   "model": "createworkshop:shop_ram"
+  },
+  "part=5": {
+   "model": "createworkshop:shop_rivet_ram"
+  },
+  "part=6": {
+   "model": "createworkshop:shop_chuck"
+  },
+  "part=7": {
+   "model": "createworkshop:shop_drum"
+  },
+  "part=8": {
+   "model": "createworkshop:shop_table"
+  },
+  "part=9": {
+   "model": "createworkshop:shop_piston"
+  },
+  "part=10": {
+   "model": "createworkshop:shop_crank"
+  },
+  "part=11": {
+   "model": "createworkshop:shop_crucible"
+  },
+  "part=12": {
+   "model": "createworkshop:shop_ram"
+  },
+  "part=13": {
+   "model": "createworkshop:shop_ram"
+  },
+  "part=14": {
+   "model": "createworkshop:shop_ram"
+  },
+  "part=15": {
+   "model": "createworkshop:shop_ram"
+  }
+ }
+}

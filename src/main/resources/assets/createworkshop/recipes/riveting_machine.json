@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " R ",
+  "ICI",
+  " X "
+ ],
+ "key": {
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:riveting_machine",
+  "count": 1
+ }
+}

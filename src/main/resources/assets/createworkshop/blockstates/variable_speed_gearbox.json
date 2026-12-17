@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:variable_speed_gearbox"
+  },
+  "facing=east": {
+   "model": "createworkshop:variable_speed_gearbox",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:variable_speed_gearbox",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:variable_speed_gearbox",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "createworkshop:variable_speed_gearbox",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "createworkshop:variable_speed_gearbox",
+   "x": 90
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:kinetic_loom"
+  },
+  "facing=east": {
+   "model": "createworkshop:kinetic_loom",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:kinetic_loom",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:kinetic_loom",
+   "y": 270
+  }
+ }
+}

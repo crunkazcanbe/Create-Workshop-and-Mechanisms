@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " B ",
+  "XCX",
+  " B "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_block"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:industrial_flywheel",
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "PPP",
+  "LLL",
+  "AXA"
+ ],
+ "key": {
+  "P": {
+   "type": "forge:ore_dict",
+   "ore": "plankWood"
+  },
+  "L": {
+   "item": "minecraft:leather"
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:mechanical_bellows",
+  "count": 1
+ }
+}

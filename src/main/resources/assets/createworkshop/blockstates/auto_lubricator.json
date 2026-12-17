@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:auto_lubricator"
+  },
+  "facing=east": {
+   "model": "createworkshop:auto_lubricator",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:auto_lubricator",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:auto_lubricator",
+   "y": 270
+  }
+ }
+}

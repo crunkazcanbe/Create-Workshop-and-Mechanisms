@@ -1,0 +1,20 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:slime_ball"
+  },
+  {
+   "item": "minecraft:coal",
+   "data": 0
+  },
+  {
+   "item": "minecraft:dye",
+   "data": 15
+  }
+ ],
+ "result": {
+  "item": "createworkshop:grease",
+  "count": 4
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "A A",
+  "RXR",
+  "ACA"
+ ],
+ "key": {
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:mechanical_sieve",
+  "count": 1
+ }
+}

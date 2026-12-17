@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "createworkshop:iron_sword_blade"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  }
+ ],
+ "result": {
+  "item": "minecraft:iron_sword",
+  "nbt": {
+   "ench": [
+    {
+     "id": 34,
+     "lvl": 1
+    }
+   ]
+  }
+ }
+}

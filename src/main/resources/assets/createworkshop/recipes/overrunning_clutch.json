@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " B ",
+  "XCX",
+  " G "
+ ],
+ "key": {
+  "B": {
+   "item": "createworkshop:bolts"
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  },
+  "G": {
+   "item": "createworkshop:machined_gear"
+  }
+ },
+ "result": {
+  "item": "createworkshop:overrunning_clutch",
+  "count": 1
+ }
+}

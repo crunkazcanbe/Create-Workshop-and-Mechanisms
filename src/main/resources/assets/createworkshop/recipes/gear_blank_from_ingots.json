@@ -1,0 +1,17 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "createworkshop:iron_rod"
+  }
+ ],
+ "result": {
+  "item": "createworkshop:gear_blank"
+ }
+}

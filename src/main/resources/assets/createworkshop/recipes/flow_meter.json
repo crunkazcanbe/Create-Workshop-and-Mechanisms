@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " E ",
+  "PBP"
+ ],
+ "key": {
+  "E": {
+   "item": "create:ingredient",
+   "data": 10
+  },
+  "P": {
+   "item": "create:fluid_pipe"
+  },
+  "B": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:flow_meter",
+  "count": 2
+ }
+}

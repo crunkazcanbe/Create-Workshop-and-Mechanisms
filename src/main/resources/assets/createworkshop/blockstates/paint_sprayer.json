@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:paint_sprayer"
+  },
+  "facing=east": {
+   "model": "createworkshop:paint_sprayer",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:paint_sprayer",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:paint_sprayer",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "createworkshop:paint_sprayer",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "createworkshop:paint_sprayer",
+   "x": 90
+  }
+ }
+}

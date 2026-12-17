@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "B B",
+  "SCS",
+  "BXB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:brick_block"
+  },
+  "S": {
+   "item": "create:ingredient",
+   "data": 23
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:automated_foundry",
+  "count": 1
+ }
+}

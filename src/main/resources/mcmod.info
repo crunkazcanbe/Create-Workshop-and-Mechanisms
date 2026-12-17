@@ -1,0 +1,10 @@
+[{
+  "modid": "createworkshop",
+  "name": "Create: Workshop & Mechanisms",
+  "description": "Ten workshop machines for Create Legacy+: differential + planetary gearset, mechanical bellows, drop forge (drop hammer + forging anvil), freezing + drying fan processing, mechanical sieve, potter's wheel + kiln, clock tower, paint sprayer, kinetic loom with punch cards, dynamometer + flow meter with history graphs on display boards. Our own design, code and art in Create's look.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "authorList": ["crunkazcanbe"],
+  "credits": "Built on Create Legacy+ (Siepert123 / Melon Studios, MIT) and Create (simibubi, MIT; textures referenced from the Create Legacy+ jar, MIT era).",
+  "dependencies": ["create"]
+}]

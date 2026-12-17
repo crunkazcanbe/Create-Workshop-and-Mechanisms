@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " D ",
+  "RCR",
+  " X "
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:wire_drawing_machine",
+  "count": 1
+ }
+}

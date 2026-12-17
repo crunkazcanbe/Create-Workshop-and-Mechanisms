@@ -1,0 +1,21 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " L ",
+  "LGL",
+  " L "
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:lever"
+  },
+  "G": {
+   "item": "create:gearbox",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:power_splitter",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "createworkshop:woven_cloth"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  }
+ ],
+ "result": {
+  "item": "create:sail",
+  "count": 2
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " I ",
+  "XCX",
+  " I "
+ ],
+ "key": {
+  "I": {
+   "item": "create:ingredient",
+   "data": 24
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:centrifugal_clutch",
+  "count": 1
+ }
+}

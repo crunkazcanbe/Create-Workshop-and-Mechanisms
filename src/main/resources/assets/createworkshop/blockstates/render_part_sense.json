@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "part=0": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=1": {
+   "model": "createworkshop:seq_drum"
+  },
+  "part=2": {
+   "model": "createworkshop:load_plate"
+  },
+  "part=3": {
+   "model": "createworkshop:cnc_gantry"
+  },
+  "part=4": {
+   "model": "createworkshop:cnc_spindle"
+  },
+  "part=5": {
+   "model": "createworkshop:gate_gears"
+  },
+  "part=6": {
+   "model": "createworkshop:probe_mercury"
+  },
+  "part=7": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=8": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=9": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=10": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=11": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=12": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=13": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=14": {
+   "model": "createworkshop:sense_needle"
+  },
+  "part=15": {
+   "model": "createworkshop:sense_needle"
+  }
+ }
+}

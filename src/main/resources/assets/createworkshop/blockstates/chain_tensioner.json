@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:chain_tensioner"
+  },
+  "facing=east": {
+   "model": "createworkshop:chain_tensioner",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "createworkshop:chain_tensioner",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createworkshop:chain_tensioner",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "createworkshop:chain_tensioner",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "createworkshop:chain_tensioner",
+   "x": 90
+  }
+ }
+}

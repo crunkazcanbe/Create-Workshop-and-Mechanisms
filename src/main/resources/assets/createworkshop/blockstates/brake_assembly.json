@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createworkshop:brake_assembly",
+   "uvlock": true,
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "createworkshop:brake_assembly",
+   "uvlock": true
+  },
+  "axis=z": {
+   "model": "createworkshop:brake_assembly",
+   "uvlock": true,
+   "x": 90
+  }
+ }
+}

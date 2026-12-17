@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " G ",
+  "RER",
+  " S "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "E": {
+   "item": "create:ingredient",
+   "data": 10
+  },
+  "S": {
+   "item": "create:ingredient",
+   "data": 23
+  }
+ },
+ "result": {
+  "item": "createworkshop:machine_status_lamp",
+  "count": 2
+ }
+}

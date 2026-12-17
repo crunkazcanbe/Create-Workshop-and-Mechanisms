@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " X ",
+  "RCR",
+  " I "
+ ],
+ "key": {
+  "X": {
+   "item": "create:shaft"
+  },
+  "R": {
+   "item": "createworkshop:iron_rod"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "I": {
+   "item": "minecraft:iron_block"
+  }
+ },
+ "result": {
+  "item": "createworkshop:drop_hammer",
+  "count": 1
+ }
+}

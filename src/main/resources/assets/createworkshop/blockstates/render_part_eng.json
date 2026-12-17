@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "part=0": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=1": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=2": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=3": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=4": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=5": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=6": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=7": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=8": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=9": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=10": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=11": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=12": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=13": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=14": {
+   "model": "createworkshop:lube_plunger"
+  },
+  "part=15": {
+   "model": "createworkshop:lube_plunger"
+  }
+ }
+}

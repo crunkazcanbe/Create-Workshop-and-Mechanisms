@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "part=0": {
+   "model": "createworkshop:diff_cage"
+  },
+  "part=1": {
+   "model": "createworkshop:planets"
+  },
+  "part=2": {
+   "model": "createworkshop:bellows_board"
+  },
+  "part=3": {
+   "model": "createworkshop:bellows_leather"
+  },
+  "part=4": {
+   "model": "createworkshop:drop_ram"
+  },
+  "part=5": {
+   "model": "createworkshop:sieve_mesh"
+  },
+  "part=6": {
+   "model": "createworkshop:wheel_disc"
+  },
+  "part=7": {
+   "model": "createworkshop:loom_heddle"
+  },
+  "part=8": {
+   "model": "createworkshop:loom_shuttle"
+  },
+  "part=9": {
+   "model": "createworkshop:loom_beam"
+  },
+  "part=10": {
+   "model": "createworkshop:dyno_needle"
+  },
+  "part=11": {
+   "model": "createworkshop:drop_ram"
+  },
+  "part=12": {
+   "model": "createworkshop:sprayer_rod"
+  },
+  "part=13": {
+   "model": "createworkshop:diff_cage"
+  },
+  "part=14": {
+   "model": "createworkshop:diff_cage"
+  },
+  "part=15": {
+   "model": "createworkshop:diff_cage"
+  }
+ }
+}

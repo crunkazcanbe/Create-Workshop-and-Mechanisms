@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " X ",
+  "XCX",
+  "RPR"
+ ],
+ "key": {
+  "X": {
+   "item": "create:shaft"
+  },
+  "C": {
+   "item": "create:casing",
+   "data": 2
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "P": {
+   "item": "create:ingredient",
+   "data": 14
+  }
+ },
+ "result": {
+  "item": "createworkshop:mechanical_logic_gate",
+  "count": 1
+ }
+}

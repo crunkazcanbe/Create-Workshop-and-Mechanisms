@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "PSP",
+  "XAX",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "type": "forge:ore_dict",
+   "ore": "plankWood"
+  },
+  "S": {
+   "item": "minecraft:sand",
+   "data": 0
+  },
+  "X": {
+   "item": "create:shaft"
+  },
+  "A": {
+   "item": "create:casing",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createworkshop:polishing_drum",
+  "count": 1
+ }
+}

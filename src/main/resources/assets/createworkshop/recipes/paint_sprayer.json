@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " B ",
+  "CKC",
+  " X "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:bucket"
+  },
+  "C": {
+   "item": "create:ingredient",
+   "data": 22
+  },
+  "K": {
+   "item": "create:casing",
+   "data": 1
+  },
+  "X": {
+   "item": "create:shaft"
+  }
+ },
+ "result": {
+  "item": "createworkshop:paint_sprayer",
+  "count": 1
+ }
+}

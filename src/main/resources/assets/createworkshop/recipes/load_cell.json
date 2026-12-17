@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "PPP",
+  "ARA"
+ ],
+ "key": {
+  "P": {
+   "item": "create:ingredient",
+   "data": 24
+  },
+  "A": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "createworkshop:load_cell",
+  "count": 1
+ }
+}

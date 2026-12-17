@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "createworkshop:load_cell"
+  },
+  "facing=east": {
+   "model": "createworkshop:load_cell"
+  },
+  "facing=south": {
+   "model": "createworkshop:load_cell"
+  },
+  "facing=west": {
+   "model": "createworkshop:load_cell"
+  },
+  "facing=up": {
+   "model": "createworkshop:load_cell"
+  },
+  "facing=down": {
+   "model": "createworkshop:load_cell"
+  }
+ }
+}
